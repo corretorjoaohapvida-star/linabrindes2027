@@ -1,0 +1,150 @@
+.brindes-clientes {
+  --brindes-pinho: #254e43;
+  --brindes-menta: #dceee4;
+  --brindes-lilas: #f1e9f6;
+  --brindes-rosa: #f7e5ec;
+  --brindes-borda: #cadfd4;
+}
+
+.brindes-clientes .hero {
+  background: radial-gradient(ellipse at 17% 6%, #fffcf0, transparent 66%),
+    linear-gradient(132deg, #e6f1e8, #daeee4 66%, #ece4f3);
+}
+
+.brindes-clientes .topbar {
+  background: #e1eee6;
+  color: var(--brindes-pinho);
+}
+
+.brindes-clientes .hero h1 span {
+  color: var(--brindes-pinho);
+}
+
+.brindes-clientes .hero .badge,
+.brindes-clientes .hero-mini-copy .mimos-eyebrow {
+  color: var(--brindes-pinho);
+}
+
+.brindes-clientes .hero .badge,
+.brindes-clientes .hero-mini-feature {
+  border-color: var(--brindes-borda);
+}
+
+.brindes-clientes .hero-mini-feature {
+  background: #fcfcf5;
+}
+
+.brindes-clientes .cta,
+.brindes-clientes .offer.feat .body > .cta {
+  background: linear-gradient(180deg, #397361, #285445);
+  color: #fffefa;
+  box-shadow: 0 8px 22px #2854452e;
+}
+
+.brindes-clientes .cta:hover {
+  box-shadow: 0 12px 26px #28544541;
+}
+
+.brindes-clientes .offers .basic .body > .cta {
+  background: #f1e7f5;
+  color: #573c63;
+  border-color: #d6c4df;
+}
+
+.brindes-clientes .offer.feat {
+  border-color: #4c826e;
+  box-shadow: 0 14px 40px #28544520;
+}
+
+.brindes-clientes .offer.feat .head {
+  background: linear-gradient(135deg, #285445, #397361);
+}
+
+.brindes-clientes #coletiva-completa {
+  background: linear-gradient(180deg, #fffbf6, var(--brindes-lilas));
+}
+
+.brindes-clientes #feedbacks-lina {
+  background: #fbf6fa;
+}
+
+.brindes-clientes .va-slide img {
+  object-fit: contain;
+  background: #fffdf7;
+}
+
+.brindes-clientes .before-after-pair figure img,
+.brindes-clientes .polaroid-photos img {
+  object-fit: contain;
+  background: #fff;
+}
+
+.brindes-clientes .before-after-card {
+  border-color: var(--brindes-borda);
+}
+
+.brindes-clientes .before-after-pair figure:first-child > span {
+  background: var(--brindes-lilas);
+  color: #523763;
+}
+
+.brindes-clientes .before-after-pair figure:last-child > span {
+  background: var(--brindes-menta);
+  color: var(--brindes-pinho);
+}
+
+.brindes-clientes .brindes-imagem-nota {
+  display: block;
+  margin-top: 8px;
+  color: #61596b;
+  font-size: .77rem;
+  line-height: 1.5;
+}
+
+.brindes-clientes .polaroid-photos img {
+  aspect-ratio: 4 / 5;
+}
+
+.brindes-clientes .mimos-polaroid {
+  background: linear-gradient(135deg, #fdf7ee, var(--brindes-rosa) 57%, var(--brindes-lilas));
+}
+
+.brindes-mosaic {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+  width: 100%;
+  max-width: 385px;
+  padding: 5px;
+  margin-inline: auto;
+  border: 1px solid var(--brindes-borda);
+  border-radius: 14px;
+  background: var(--brindes-menta);
+}
+
+.brindes-clientes .brindes-mosaic img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  border-radius: 6px;
+  background: white;
+}
+
+.brindes-clientes .mimos-conjunto .brindes-mosaic-frame {
+  width: min(100%, 380px);
+}
+
+.brindes-clientes #oferta .offer-pricing {
+  min-height: 0;
+  padding-top: 12px;
+}
+
+@media (max-width: 760px) {
+  .brindes-clientes .mimos-conjunto .brindes-mosaic-frame {
+    width: min(100%, 290px);
+    margin-inline: auto;
+  }
+}
